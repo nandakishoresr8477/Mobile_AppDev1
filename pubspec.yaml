@@ -1,0 +1,33 @@
+name: app1_dev
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.14.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^9.0.0
+  material_ui: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Baltime
+      fonts:
+        - asset: assets/fonts/Baltime.ttf
+
+    - family: Ohmanly
+      fonts:
+        - asset: assets/fonts/Ohmanly.otf
+
+    - family: TokyoMatcha
+      fonts:
+        - asset: assets/fonts/Tokyo Matcha.ttf
