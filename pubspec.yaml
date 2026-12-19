@@ -31,3 +31,7 @@ flutter:
     - family: TokyoMatcha
       fonts:
         - asset: assets/fonts/Tokyo Matcha.ttf
+    
+    - family: cnrcs
+      fonts:
+        - asset: assets/fonts/cnrcs.otf
